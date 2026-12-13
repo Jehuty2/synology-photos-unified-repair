@@ -2,9 +2,9 @@
 
 [中文说明](README.zh-CN.md)
 
-**Experimental community project / alpha.** A one-shot, server-side tool for repairing missing Synology Photos thumbnails and compatible video previews without changing original media. It uses ImageMagick, FFmpeg and Intel VA-API, with bounded concurrency, per-item checks, database backups and a resume journal.
+**Experimental community project / alpha.** A one-shot, server-side tool for repairing the historical backlog of missing Synology Photos photo thumbnails, video posters and compatible playback previews without changing original media. It uses ImageMagick, FFmpeg and Intel VA-API, with bounded concurrency, per-item checks, database backups and a resume journal.
 
-This is not a Synology product, official support utility, AME replacement or scheduled monitoring service.
+The focus is existing media that already failed to generate previews, not new-upload monitoring, general media management, or codec licensing changes. This is not a Synology product, official support utility, AME replacement or scheduled monitoring service.
 
 ## Compatibility and safety
 

@@ -1,0 +1,23 @@
+name: Local synthetic tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  synthetic-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # actions/checkout v7.0.1; verified release commit pinned for reproducibility.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Syntax check
+        run: python3 -m py_compile repair.py
+      - name: Synthetic tests (no NAS or database)
+        run: python3 -m unittest discover -s tests -v
